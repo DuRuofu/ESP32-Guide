@@ -142,7 +142,7 @@ slot_config.flags |= SDMMC_SLOT_FLAG_INTERNAL_PULLUP;
 3. 使用 `mount_config` 挂载 SD 卡上的 FAT 分区。
 4. 使用 `base_path` 指定的路径在 VFS 中注册 FATFS 库。
    
-关于这个函数的有关内容，之前的文章也有提到：[ESP32存储-3.VFS虚拟文件系统](https://www.duruofu.top/2024/03/06/4.%E7%A1%AC%E4%BB%B6%E7%9B%B8%E5%85%B3/MCU/ESP32/04.ESP32%E5%AD%98%E5%82%A8%E5%99%A8%E5%85%A5%E9%97%A8/4.3-ESP32%E5%AD%98%E5%82%A8-VFS%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F/ESP32%E5%AD%98%E5%82%A8-VFS%E8%99%9A%E6%8B%9F%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E5%85%A5%E9%97%A8/)
+关于这个函数的有关内容，之前的文章也有提到：[ESP32存储-3.VFS虚拟文件系统](https://blog.duruofu.top/Blog/03.Embedded/ESP32/2024-ESP32-Guide/04.ESP32%E5%AD%98%E5%82%A8%E5%99%A8%E5%85%A5%E9%97%A8/4.3-ESP32%E5%AD%98%E5%82%A8-VFS%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F/ESP32%E5%AD%98%E5%82%A8-VFS%E8%99%9A%E6%8B%9F%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E5%85%A5%E9%97%A8.html)
 
 ```c
 	esp_vfs_fat_sdmmc_mount_config_t mount_config = {

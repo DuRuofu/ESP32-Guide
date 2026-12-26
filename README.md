@@ -8,7 +8,7 @@
 ## 在线阅读：
 
 -  [github-pages](https://duruofu.github.io/ESP32-Guide)
-- [DuRuofu的个人博客](https://blog.duruofu.top/docs/03.Embedded/ESP32/2025-ESP32-Guide/README.html)
+- [DuRuofu的个人博客](https://blog.duruofu.top/Blog/03.Embedded/ESP32/2025-ESP32-Guide/README.html)
 
 此外，文档配有对应的视频教程，可前往[B站（点击跳转）](https://www.bilibili.com/video/BV1fi6qY5EAC/?vd_source=ef5a0ab0106372751602034cdd9ab98e)浏览。
 

@@ -16,7 +16,7 @@ I2C 具有简单且制造成本低廉等优点，主要用于低速外围设备�
 
 ESP32 有2个 I2C 控制器（也称为端口），负责处理在 I2C 总线上的通信。每个控制器都可以设置为主机或从机。
 
-关于I2C的详细介绍可以查看我之前写的一篇博客：[IIC协议解析-DuRuofu](https://www.duruofu.top/2024/02/05/4.%E7%A1%AC%E4%BB%B6%E7%9B%B8%E5%85%B3/%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE/IIC%E5%8D%8F%E8%AE%AE%E8%A7%A3%E6%9E%90/)和相关科普视频:[4分钟看懂！I2C通讯协议 最简单的总线通讯！](https://www.bilibili.com/video/BV1dg4y1H773/?spm_id_from=333.337.search-card.all.click),这里默认大家了解基本的I2C知识,仅介绍在ESP-IDF环境下如何使用。
+关于I2C的详细介绍可以查看我之前写的一篇博客：[IIC协议解析-DuRuofu](https://blog.duruofu.top/Blog/03.Embedded/FPGA/4.IIC%E5%8D%8F%E8%AE%AE%E8%A7%A3%E6%9E%90.html)和相关科普视频:[4分钟看懂！I2C通讯协议 最简单的总线通讯！](https://www.bilibili.com/video/BV1dg4y1H773/?spm_id_from=333.337.search-card.all.click),这里默认大家了解基本的I2C知识,仅介绍在ESP-IDF环境下如何使用。
 
 我们只需要了解基本的I2C帧结构：
 
@@ -357,4 +357,4 @@ void app_main(void)
 
 1. https://docs.espressif.com/projects/esp-idf/zh_CN/release-v5.1/esp32/api-reference/peripherals/i2c.html
 2. https://www.bilibili.com/video/BV1dg4y1H773/?spm_id_from=333.337.search-card.all.click
-3. https://www.duruofu.top/2024/02/05/4.%E7%A1%AC%E4%BB%B6%E7%9B%B8%E5%85%B3/%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE/IIC%E5%8D%8F%E8%AE%AE%E8%A7%A3%E6%9E%90/
+3. https://blog.duruofu.top/Blog/03.Embedded/FPGA/4.IIC%E5%8D%8F%E8%AE%AE%E8%A7%A3%E6%9E%90.html
